@@ -41,6 +41,11 @@ The model's performance was tested under various scenarios:
 
 ---
 
+## Playing Game
+* Firstly Click on "Start model" button. let the model detection start.
+* Then Click on "Play Game" and enjoy
+
+
 ## Observations
 
 ### 1. Impact of Dataset Size and Training Parameters
